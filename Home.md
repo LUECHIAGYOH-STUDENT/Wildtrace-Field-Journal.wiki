@@ -1,4 +1,4 @@
-# Wildtrace user guide
+# Wildtrace User Guide
 
 Wildtrace is a personal journal for recording wildlife encounters and looking back at patterns in your own notes. It does not identify species automatically or estimate wildlife populations.
 
